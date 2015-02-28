@@ -1,5 +1,3 @@
-<center>
-  # Waly
-</center>
+# Waly
 
 ## Introduction
