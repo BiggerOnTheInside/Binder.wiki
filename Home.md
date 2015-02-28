@@ -1,10 +1,11 @@
-# Waly
+<h1>Waly</h1>
+<br />
+<br />
+<h2>Introduction</h2>
 
-## Introduction
+Hello, my name is Walt (wxwsk8er, MrOctocat). I am the creator of Waly, a player->civilization advancement game for the minecraft server network known as [Shotbow](http://www.shotbow.net). I wrote the game as a gift to the community, and hope it will provide many hours of fun gaming to all.
 
-    Hello, my name is Walt (wxwsk8er, MrOctocat). I am the creator of Waly, a player->civilization advancement game for the minecraft server network known as [Shotbow](http://www.shotbow.net). I wrote the game as a gift to the community, and hope it will provide many hours of fun gaming to all.
-
-    The game is written in Java, and can run on most servers. It uses the default spigot API for spigot 1.8.*, Waly comes with it's own API soley coded for [Shotbow's](http://www.shotbow.net) developers to constantly add on to the game at will, making all our lives easyer.
+The game is written in Java, and can run on most servers. It uses the default spigot API for spigot 1.8.*, Waly comes with it's own API soley coded for [Shotbow's](http://www.shotbow.net) developers to constantly add on to the game at will, making all our lives easyer.
 
 ## Gameplay
 
