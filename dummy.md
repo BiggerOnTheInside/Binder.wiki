@@ -2,4 +2,4 @@
 
 ### Network Owner
 
-![(wxwsk8er)](http://minotar.net/helm/wxwsk8er)
+![(wxwsk8er)](http://minotar.net/helm/wxwsk8er/100.png)
